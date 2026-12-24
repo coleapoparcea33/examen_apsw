@@ -16,13 +16,12 @@
 - Retestare și rezultat: După resetare ambele filtre sunt goale și apar 6 rezultate.
 ## Eroarea 3
 
-- Pași de reproducere și date folosite
-- Rezultat observat
-- Rezultat așteptat
-- Fișier, componentă și cauză
-- Modificare efectuată
-- Retestare și rezultat
-
+- Pași de reproducere și date folosite: Deschid fișa „Confirmarea domiciliului” (taxa 0).
+- Rezultat observat: Taxa apare „Nespecificată”.
+- Rezultat așteptat: Taxa apare „Gratuit”, ca în catalog.
+- Fișier, componentă și cauză: src/Details.jsx, Details. Valoarea 0 era tratată ca falsă în condiție.
+- Modificare efectuată: Am verificat explicit service.fee === 0.
+- Retestare și rezultat: Fișa arată „Gratuit”, iar serviciile cu taxă arată suma în lei.
 ## Servicii favorite
 - Componente create sau modificate
 - Unde se păstrează starea și cum se actualizează
