@@ -23,6 +23,6 @@
 - Modificare efectuată: Am verificat explicit service.fee === 0.
 - Retestare și rezultat: Fișa arată „Gratuit”, iar serviciile cu taxă arată suma în lei.
 ## Servicii favorite
-- Componente create sau modificate
-- Unde se păstrează starea și cum se actualizează
-- Teste efectuate și rezultate
+- Componente create sau modificate: am creat Favorites.jsx; am modificat App.jsx și Catalog.jsx; am reutilizat ServiceCard.
+- Unde se păstrează starea și cum se actualizează: în App, cu useState. Butonul apelează toggleFavorite, care adaugă sau elimină id-ul. useEffect salvează lista în localStorage.
+- Teste efectuate și rezultate: am adăugat 2 favorite, am reîncărcat pagina (au rămas), am deschis detaliile, apoi le-am eliminat și a apărut mesajul pentru lista goală.
